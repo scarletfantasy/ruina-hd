@@ -1,0 +1,11 @@
+# 玩家安装包与 Player 源码包使用 GitHub Release 附件。
+*.zip
+*.easyrpg
+*.exe
+*.bin
+*.dmp
+/dist/
+/releases/
+/game/
+/game_hd/
+/modern/
