@@ -10,11 +10,11 @@
 
 ## 下载与运行
 
-| 版本 | 适用平台 | 下载 v1.2.1 |
+| 版本 | 适用平台 | 下载 v1.3.0 |
 | --- | --- | --- |
-| Windows 完整包 | Windows x64，内含游戏和运行器 | [下载 ZIP](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.2.1/Ruina-HD-v1.2.1-Windows-x64.zip) |
-| Windows 高清补丁 | Windows x64，已有中文 1.21 版游戏 | [下载补丁 ZIP](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.2.1/Ruina-HD-v1.2.1-Patch-Windows-x64.zip) |
-| Android 独立版 | Android 6.0 及以上，支持 ARM64 和 32 位 ARM | [下载 APK](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.2.1/Ruina-HD-v1.2.1-Android-Standalone.apk) |
+| Windows 完整包 | Windows x64，内含游戏和运行器 | [下载 ZIP](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.3.0/Ruina-HD-v1.3.0-Windows-x64.zip) |
+| Windows 高清补丁 | Windows x64，已有中文 1.21 版游戏 | [下载补丁 ZIP](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.3.0/Ruina-HD-v1.3.0-Patch-Windows-x64.zip) |
+| Android 独立版 | Android 6.0 及以上，支持 ARM64 和 32 位 ARM | [下载 APK](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.3.0/Ruina-HD-v1.3.0-Android-Standalone.apk) |
 
 ### Windows 完整包
 
@@ -45,9 +45,9 @@
 
 下载后直接安装 APK。虚拟按键布局可以在「游戏设置 → 触控与按键」中编辑。
 
-## v1.2.1 更新
+## v1.3.0 更新
 
-修复 Windows 和 Android 上部分片尾画面的透明度异常，恢复原有暗角和黑色字幕背景。游戏数据与高清资源沿用 v1.2.0，已有存档可继续使用。
+背包支持按分类查找道具，最多可固定 6 件常用品。对话回顾支持搜索和收藏。地图交互提示可在「游戏设置 → 高级设置 → 便捷功能」中开启。Android 版打开冒险手册时会暂时收起虚拟按键，导出书签时也可一并导出自动备份和回滚前的存档。
 
 ## 主要功能
 
@@ -57,7 +57,7 @@
 - **画面与声音**。优化高清渲染，可设置帧率上限，并在高清 OGG 配乐与原版 MIDI 之间切换。
 - **更新提醒**。Windows 会在标题画面提示新版本，Android 可在侧栏手动检查更新。
 
-标题画面的「游戏设置」可调字体、字号、音量与显示方式。Windows 游玩期间可按 `F1` 打开设置。[v1.2.1 发布说明](https://github.com/scarletfantasy/ruina-hd/releases/tag/v1.2.1)
+标题画面的「游戏设置」可调字体、字号、音量与显示方式。Windows 游玩期间可按 `F1` 打开设置。[v1.3.0 发布说明](https://github.com/scarletfantasy/ruina-hd/releases/tag/v1.3.0)
 
 ## 游戏画面
 
@@ -89,8 +89,8 @@
 
 ## 开源源码与文件校验
 
-- 修改后的 EasyRPG Player 运行器代码遵循 **GPLv3**，每个 Release 均同页附带对应源码。[v1.2.1 Player 源码](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.2.1/Ruina-HD-v1.2.1-Player-source.zip)
-- 可在 PowerShell 中使用 `Get-FileHash <文件名> -Algorithm SHA256` 核对下载文件。[v1.2.1 SHA256SUMS.txt](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.2.1/SHA256SUMS.txt)
+- 修改后的 EasyRPG Player 运行器代码遵循 **GPLv3**，每个 Release 均同页附带对应源码。[v1.3.0 Player 源码](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.3.0/Ruina-HD-v1.3.0-Player-source.zip)
+- 可在 PowerShell 中使用 `Get-FileHash <文件名> -Algorithm SHA256` 核对下载文件。[v1.3.0 SHA256SUMS.txt](https://github.com/scarletfantasy/ruina-hd/releases/download/v1.3.0/SHA256SUMS.txt)
 
 ## 制作与署名
 
